@@ -1,0 +1,6 @@
+/.vs/
+/out/
+/build/
+/cmake-build-*/
+/JetSimulation/
+/CMakeUserPresets.json
